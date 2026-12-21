@@ -4,8 +4,12 @@
 
 - year: 2026
   type: paper
-  citation: '**Fan Jiang**, S. Singh, and K. Osypov, Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes'
-  pdf: assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf
+  citation: '**F. Jiang**, M. Gomes, and K. Osypov, Uncertainty-Aware Acoustic Impedance Inversion from Seismic and Well Data Using a MultiChannel Variational Autoencoder'
+  pdf: /assets/papers/2026_MultiCH_VAE_FINAL.pdf
+- year: 2026
+  type: paper
+  citation: '**F. Jiang**, S. Singh, and K. Osypov, Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes'
+  pdf: /assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf
 - year: 2025
   type: patent
   citation: '**F. Jiang**, A. Jaramillo, S. Angelovich, Frequency-dependent machine learning model in seismic interpretation'
