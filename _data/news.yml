@@ -2,6 +2,8 @@
 #   date: anything you like ("2026-12", "Dec 2026", "2025")
 #   text: Markdown — links look like [title](https://...)
 - date: "2026"
+  text: "New paper: *Uncertainty-Aware Acoustic Impedance Inversion from Seismic and Well Data Using a MultiChannel Variational Autoencoder* [[PDF](/assets/papers/2026_MultiCH_VAE_FINAL.pdf)]"
+- date: "2026"
   text: "New paper: *Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes* [[PDF](/assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf)]"
 - date: "2025"
   text: "Granted U.S. patent US12320939B2 — *Frequency-dependent machine learning model in seismic interpretation* [[PDF](/assets/uploads/2026/01/Granted_US12320939B2.pdf)]"
