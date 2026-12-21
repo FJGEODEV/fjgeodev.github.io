@@ -1,20 +1,10 @@
-{% comment %} Home-page hero: animated seismic wiggle section (assets/js/site.js) + stats counted from _data. {% endcomment %}
-{% assign patents = site.data.publications | where: "type", "patent" %}
-{% assign papers = site.data.publications | where: "type", "paper" %}
-{% assign years = site.data.publications | map: "year" | sort %}
-{% assign first_year = years | first %}
-{% assign span = site.time | date: "%Y" | minus: first_year %}
+{% comment %} Home-page hero: animated seismic wiggle section (assets/js/site.js). {% endcomment %}
 <section class="hero" id="hero">
   <canvas id="seismic" aria-hidden="true"></canvas>
   <div class="hero-inner wrap">
     <p class="hero-kicker">Fan Jiang · {{ site.tagline }}</p>
     <h1 class="hero-title">{{ page.title }}</h1>
     <p class="hero-sub">Deep learning for seismic interpretation: salt, faults &amp; facies.<br>Seismic modeling, imaging &amp; inversion.</p>
-    <div class="hero-stats">
-      <div><b data-count="{{ patents.size }}">{{ patents.size }}</b><span>granted U.S. patents</span></div>
-      <div><b data-count="{{ papers.size }}">{{ papers.size }}</b><span>selected publications</span></div>
-      <div><b data-count="{{ span }}">{{ span }}</b><span>years of research</span></div>
-    </div>
     <div class="hero-cta">
       <a class="btn btn-primary" href="{{ '/publication/' | relative_url }}">Publications</a>
       <a class="btn btn-ghost" href="#highlights">Research highlights</a>

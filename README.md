@@ -51,7 +51,7 @@ Leave out `images` to get a patterned placeholder, and add `status: In press` fo
 
 ## The animated header
 
-The seismic animation at the top of the home page is drawn live by `assets/js/site.js`, so no video is involved. The headline numbers (patents, publications, years) are counted automatically from `_data/publications.yml`.
+The seismic animation at the top of the home page is drawn live by `assets/js/site.js`, so no video is involved.
 
 ## Editing a page
 
