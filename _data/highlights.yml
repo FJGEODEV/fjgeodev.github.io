@@ -2,6 +2,12 @@
 # To add one, copy an entry to the top. Fields: title, authors, year, pdf, images (list), caption.
 # Upload figures to assets/ and reference them as /assets/....
 
+- title: Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes
+  authors: Jiang et al
+  pdf: /assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf
+  images:
+  - /assets/uploads/2026/01/ddpm_gascloud.png
+  year: 2026
 - title: Vision Transformer with Affinity Similarity Model for Interactive Seismic Interpretation
   authors: Jiang et al
   pdf: /assets/uploads/2026/01/2025_IMAGE_Affinity_ViT_for-Interactive_Seismic_Interpretation.pdf
