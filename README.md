@@ -34,6 +34,25 @@ Edit **`_data/news.yml`** and add an entry at the top:
 ```
 The home page shows the 8 newest items.
 
+## Adding a research highlight (home page cards)
+
+Edit **`_data/highlights.yml`** and add an entry at the top:
+```yaml
+- title: My new method for ...
+  authors: Jiang et al.
+  year: 2026
+  venue: IMAGE            # optional badge
+  pdf: /assets/papers/2026_new.pdf
+  images:                 # first image is the card picture; click opens all of them
+  - /assets/papers/2026_new_fig1.png
+  caption: One or two sentences about the figure.
+```
+Leave out `images` to get a patterned placeholder, and add `status: In press` for a badge.
+
+## The animated header
+
+The seismic animation at the top of the home page is drawn live by `assets/js/site.js`, so no video is involved. The headline numbers (patents, publications, years) are counted automatically from `_data/publications.yml`.
+
 ## Editing a page
 
 Each page is a Markdown file, and you can edit any of them on github.com:

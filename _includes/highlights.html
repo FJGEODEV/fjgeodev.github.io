@@ -1,0 +1,22 @@
+{% comment %} Research highlight cards — data in _data/highlights.yml {% endcomment %}
+<div class="hl-grid" id="highlights">
+{% for h in site.data.highlights %}
+  <article class="hl reveal">
+    {% if h.images %}
+    <button class="hl-fig" type="button" data-gallery='{{ h.images | jsonify }}' data-title="{{ h.title | escape }}" aria-label="Enlarge figure">
+      <img src="{{ h.images[0] | relative_url }}" alt="{{ h.title | escape }}" loading="lazy">
+      {% if h.images.size > 1 %}<span class="hl-count">+{{ h.images.size | minus: 1 }}</span>{% endif %}
+    </button>
+    {% else %}
+    <div class="hl-fig hl-noimg" aria-hidden="true"><span>〰</span></div>
+    {% endif %}
+    <div class="hl-body">
+      <div class="hl-meta"><span class="hl-year">{{ h.year }}</span>{% if h.status %}<span class="badge">{{ h.status }}</span>{% endif %}{% if h.venue %}<span class="hl-venue">{{ h.venue }}</span>{% endif %}</div>
+      <h3>{{ h.title }}</h3>
+      {% if h.authors %}<p class="hl-auth">{{ h.authors }}</p>{% endif %}
+      {% if h.caption %}<p class="hl-cap">{{ h.caption | markdownify | strip_html | strip }}</p>{% endif %}
+      {% if h.pdf %}<a class="pdf" href="{{ h.pdf | relative_url }}">PDF</a>{% endif %}
+    </div>
+  </article>
+{% endfor %}
+</div>
