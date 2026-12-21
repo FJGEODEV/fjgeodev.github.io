@@ -1,0 +1,11 @@
+# News shown on the home page, newest first. Copy an entry to add one.
+#   date: anything you like ("2026-12", "Dec 2026", "2025")
+#   text: Markdown — links look like [title](https://...)
+- date: "2025"
+  text: "Granted U.S. patent US12320939B2 — *Frequency-dependent machine learning model in seismic interpretation* [[PDF](/assets/uploads/2026/01/Granted_US12320939B2.pdf)]"
+- date: "2025"
+  text: "Granted U.S. patent US12266132 — *Geological feature detection using generative adversarial neural networks* [[PDF](/assets/uploads/2026/01/GRANTED_US12266132.pdf)]"
+- date: "2025"
+  text: "New paper: *Vision Transformer with Affinity Similarity Model for Interactive Seismic Interpretation* [[PDF](/assets/uploads/2026/01/2025_IMAGE_Affinity_ViT_for-Interactive_Seismic_Interpretation.pdf)]"
+- date: "2025"
+  text: "New paper: *Leveraging Visual Prompting to Fine-Tune the Segment Anything Model for Seismic Facies Analysis* (EAGE) [[PDF](/assets/uploads/2026/01/2025EAGE_Visual_Prompting_Finetune_SegmentAnything.pdf)]"

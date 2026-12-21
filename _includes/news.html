@@ -1,0 +1,10 @@
+{% if site.data.news and site.data.news.size > 0 %}
+<section class="news">
+  <h2>News</h2>
+  <ul>
+  {% for n in site.data.news limit: 8 %}
+    <li><span class="news-date">{{ n.date }}</span> {{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <span class="tagline">{{ site.tagline }}</span>
+    <input type="checkbox" id="nav-toggle" aria-label="Menu"><label for="nav-toggle" class="burger">☰</label>
+    <nav>
+      {% for item in site.data.navigation %}
+        {% assign active = false %}
+        {% if item.url == '/' %}{% if page.url == '/' %}{% assign active = true %}{% endif %}
+        {% elsif page.url contains item.url %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  {{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">© {{ site.time | date: '%Y' }} {{ site.author }}</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Top menu — order shown left to right
+- title: Home
+  url: /
+- title: Projects
+  url: /projects-2/
+- title: Publications
+  url: /publication/
+- title: Seismic Imaging & Inversion
+  url: /imaging/
+- title: Certificates
+  url: /certificates/

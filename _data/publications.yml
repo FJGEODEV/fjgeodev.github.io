@@ -1,0 +1,170 @@
+# Publications & patents — newest first within each type.
+# To add one: copy an entry, edit it, and (optionally) upload the PDF to assets/papers/.
+#   type: patent | paper      citation: Markdown — **F. Jiang** makes your name bold
+
+- year: 2025
+  type: patent
+  citation: '**F. Jiang**, A. Jaramillo, S. Angelovich, Frequency-dependent machine learning model in seismic interpretation'
+  pdf: /assets/uploads/2026/01/Granted_US12320939B2.pdf
+- year: 2025
+  type: patent
+  citation: '**F. Jiang**, Geological feature detection using generative adversarial neural networks'
+  pdf: /assets/uploads/2026/01/GRANTED_US12266132.pdf
+- year: 2023
+  type: patent
+  citation: '**F. Jiang** and P. Norlund, Deep learning seismic attribute fault predictions'
+  pdf: /assets/uploads/2025/03/WO2021126284A1.pdf
+- year: 2023
+  type: patent
+  citation: '**F. Jiang** and P. Norlund, Fault skeletonization for fault identification in a subterranean enviroment'
+  pdf: /assets/uploads/2023/09/US11567225B2-Fan-Fault-skeletonization-for-fault-identification-in-a-subterranean-environment.pdf
+- year: 2022
+  type: patent
+  citation: Z. Wei, M. Meng, **F. Jiang**, Y. Mao and P. Norlund, Facilitating hydrocarbon exploration and extraction by applying a machine-learning model to seismic data
+  pdf: /assets/uploads/2022/11/US11428835B2-Facilitating-hydrocarbon-exploration-and-extraction-by-applying-a-machine-learning-model-to-seismic-data.pdf
+- year: 2020
+  type: patent
+  citation: S. Jin, **F. Jiang** and Y. Ren, Methods and systems for seismic modeling using multiple seismic source types
+  pdf: /assets/uploads/2022/11/US10712471B2-Methods-and-systems-for-seismic-modeling-using-multiple-seismic-source-types.pdf
+- year: 2019
+  type: patent
+  citation: '**F. Jiang** and S. Jin, Seismic elastic wave simulation for tilted transversely isotropic media using adaptive lebedev staggered grid'
+  pdf: /assets/uploads/2022/11/US10241222-Seismic-elastic-wave-simulation-for-tilted-transversely-isotropic-media-using-adaptive-lebedev-staggered-grid.pdf
+- year: 2017
+  type: patent
+  citation: '**F. Jiang** and S. Jin, System and methods for imaging seismic data'
+  pdf: /assets/uploads/2022/11/US9536143_System-and-methods-for-imaging-seismic-data.pdf
+- year: 2025
+  type: paper
+  citation: '**F. Jiang** et al., Vision Transformer with Affinity Similarity Model for Interactive Seismic Interpretation'
+  pdf: /assets/uploads/2026/01/2025_IMAGE_Affinity_ViT_for-Interactive_Seismic_Interpretation.pdf
+- year: 2025
+  type: paper
+  citation: '**F. Jiang** et al., Leveraging Visual Prompting to Fine-Tune the Segment Anything Model for Seismic Facies Analysis'
+  pdf: /assets/uploads/2026/01/2025EAGE_Visual_Prompting_Finetune_SegmentAnything.pdf
+- year: 2024
+  type: paper
+  citation: '**F. Jiang** and K. Osypon, Improving fault resolution from multiple angle stacks by latent feature analysis with deep learning'
+  pdf: /assets/uploads/2025/03/2024_IMAGE_Data_Fusion_From_Multiple_Angle_Stacks.pdf
+- year: 2023
+  type: paper
+  citation: '**F. Jiang**, K. Osypov, and J. Toms, Implementation of Denoising Diffusion Probability Model for Seismic Interpretation'
+  pdf: /assets/uploads/2025/03/Jiang_Implementation-of-Denoising-Diffusion-Probability-Model-for-Seismic-Interpretation.pdf
+- year: 2023
+  type: paper
+  citation: '**F. Jiang** and K. Osypov, Implementation of neural style transfer to mitigate domain discrepancy in the deep learning salt interpretation'
+  pdf: /assets/uploads/2023/09/2023_Fan_Implementation-of-neural-style-transfer-to-mitigate-domain-discrepancy.pdf
+- year: 2022
+  type: paper
+  citation: '**F. Jiang**, Implementation of frequency-dependent fault identification by convolutional neural networks with uncertainty analysis'
+  pdf: /assets/uploads/2025/03/2022-IMAGE-Implementation-of-frequency-dependent-fault-identificationby-convolutional-neural-networkswith-uncertainty-analysis.pdf
+- year: 2022
+  type: paper
+  citation: '**F. Jiang**, K. Osypov, and J. Toms, Uncertainty analysis for seismic salt interpretation by deep learning'
+  pdf: /assets/uploads/2022/11/2022-Fan-Uncertainty-Analysis-for-Seismic-Salt-Interpretation-by-CNN.pdf
+- year: 2022
+  type: paper
+  citation: '**F. Jiang** and P. Norlund, Machine learning-based feature importance analysis of seismic attributes to assist fault prediction'
+  pdf: /assets/uploads/2022/05/2022Published_Machine-Learning-Based-Feature-Importance-Analysis-of-Seismic-Attributes-to-Assisted-Fault-Prediction.pdf
+- year: 2022
+  type: paper
+  citation: P. Norlund and **F. Jiang**, Improving machine learning approaches to seismic fault imaging through training augmentation
+  pdf: /assets/uploads/2022/05/2022Published_Improving-Machine-Learning-Approaches-To-Seismic-Fault-Imaging-Through-Training-Augmentation.pdf
+- year: 2021
+  type: paper
+  citation: '**F. Jiang**, P. Norlund and David Dietz, Assisted fault identification and surface extraction by machine learning, a case study from Oman, SEG'
+  pdf: /assets/uploads/2021/09/Published_version_Jiang_AFI-Oman.pdf
+- year: 2021
+  type: paper
+  citation: '**F. Jiang** and P. Norlund, Assisted Fault Interpretation by Multi-scale Dilated Convolutional Neural Network, EAGE'
+  pdf: /assets/uploads/2021/10/2020_Jiang_Norlund_Multi-scale_AFI.pdf
+- year: 2021
+  type: paper
+  citation: '**F. Jiang** and P. Norlund, Saliency map guided salt prediction by a multi-channel convolutional neural network, ADIPEC'
+  pdf: /assets/uploads/2022/01/2021_Jiang_Saliency-Map-Guided-Salt-Prediction-by-a-Multi-Channel-Convolutional-Neural-Network.pdf
+- year: 2021
+  type: paper
+  citation: P. Norlund and **F. Jiang**, The Evolution of Assisted Fault Interpretation — Part 2, Geophysical Insights
+  pdf: /assets/uploads/2022/01/2021_Subsurface_Insight_AFI_Jiang_Norlund.pdf
+- year: 2020
+  type: paper
+  citation: '**F. Jiang**, P. Norlund, and Z., Wei, Analysis of the seismic attribute to assist salt classification by a multi-channel convolutional neural network, 2020 1 st Digitalization EAGE Conference'
+  pdf: /assets/uploads/2020/05/2020_Jiang-et-al_Analysis-of-Seismic-Attributes-to-Assist-in-the-Classification-of-Salt.pdf
+- year: 2020
+  type: paper
+  citation: '**F. Jiang** and P. Norlund, Super resolution of fault plane prediction by a generative adversarial network **,** 2020 1 st Digitalization EAGE Conference'
+  pdf: /assets/uploads/2020/05/2020_Jiang_Norlund_Super-Resolution-of-Fault-Plane-Prediction-by-a-GAN.pdf
+- year: 2020
+  type: paper
+  citation: '**F. Jiang** **** and P. Norlund, Seismic attribute guided automatic fault prediction by deep learning, 2020 82 nd EAGE Conference'
+  pdf: /assets/uploads/2020/07/2020-Jiang-and-Norlund-Seismic-Attribute-Guided-AFI-by-Deep-Learning.pdf
+- year: 2020
+  type: paper
+  citation: '**** **F. Jiang**, Seismic elastic wave modeling with an adaptive staggered grid in tilted transversely isotropic media, 2020 82 nd EAGE Conference'
+  pdf: /assets/uploads/2020/07/2020-Jiang-Adaptive-TTI-Elastic-Modeling.pdf
+- year: 2020
+  type: paper
+  citation: '**F. Jiang**, Z. Wei, and P. Norland, Seismic feature extraction by attribute-assisted convolutional neural networks, SPE-Data Science Conference [pdf]'
+- year: 2020
+  type: paper
+  citation: '**F. Jiang** and P. Norlund, Improving Resolution of a Fault Probability Map by a Deep Learning Generative Adversarial Network, 2020 AAPG Annual Convention & Exhibition [pdf]'
+- year: 2014
+  type: paper
+  citation: '**F. Jiang** and S. Jin, Hybrid viscoelastic modeling with adaptive finite difference staggered grid, SEG Expanded Abstract'
+  pdf: /assets/uploads/2020/02/2014_Jiang_Hybrid-viscoelastic-modeling-with-adaptive-finite-difference-staggered-grid.pdf
+- year: 2013
+  type: paper
+  citation: S. Jin, **F. Jiang** and X. Zhu, Viscoelastic modeling with simultaneous microseismic sources, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2013_Jin_Jiang_Zhu_Viscoelastic-modeling-with-simultaneous-microseismic-sources.pdf
+- year: 2013
+  type: paper
+  citation: '**F. Jiang** and S. Jin, Hybrid acoustic-elastic modeling method using adaptive grid finite difference scheme in marine environment, EAGE Expanded Abstract'
+  pdf: /assets/uploads/2020/02/2013_Jiang_EAGE_Hybrid-Acoustic-Elastic-Modeling-Method-Using-Adaptive-Grid-Finite-Difference-Scheme-in-Marine-Environment.pdf
+- year: 2011
+  type: paper
+  citation: '**F. Jiang** and H. Zhou, Traveltime inversion and error analysis for layered anisotropy, Journal of Applied Geophysics, V73, 101-110'
+  pdf: /assets/uploads/2020/02/2011_Jiang_Zhou_Traveltiem-inversion-and-error-analysis-for-layered-anisotropy.pdf
+- year: 2011
+  type: paper
+  citation: '**F. Jiang**, Y. Ren, and S. Jin, Experiments on elastic wave modeling in isotropic and anisotropic media, EAGE Expanded Abstract'
+  pdf: /assets/uploads/2020/02/2011_Jiang_EAGE_Experiments-on-elastic-modeling-in-isotropic-and-anisotropic-media.pdf
+- year: 2010
+  type: paper
+  citation: Z. Zou, H. Zhou, **F. Jiang** and H. Liu, Assessing the reliability of low frequency in geophone records, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2010_Zou_Zhou_Jiang_Assessing-the-reliability-of-low-frequencies-in-geophone-records.pdf
+- year: 2010
+  type: paper
+  citation: '**F. Jiang**, Waveform modeling, migration and tomographic analysis of seismic anisotropy, Ph.D. dissertation'
+  pdf: /assets/uploads/2020/02/2010_Jiang_PhD_dissertation.pdf
+- year: 2010
+  type: paper
+  citation: '**F. Jiang** and H. Zhou, A strategy to estimate anisotropic parameters vt error analysis of traveltime inversion, SEG Extended Abstract'
+  pdf: /assets/uploads/2020/02/2010_Jiang_A-strategy-to-estimate-anisotropic-parameter-by-error-analysis-of-traqveltime.pdf
+- year: 2010
+  type: paper
+  citation: 'S. Jin, **F. Jiang** and Y. Ren, Comparison of isotropic, VTI and TTI reverse time migration: an experiment on BP anisotropic benchmark dataset, SEG Expanded Abstract'
+  pdf: /assets/uploads/2020/02/2010_Jin_Jiang_Ren_TTI-RTM-comparion.pdf
+- year: 2009
+  type: paper
+  citation: '**F. Jiang** and H. Zhou, 2D Tomographic velocity model building in tilted transversely isotropic media, SEG Extended Abstract'
+  pdf: /assets/uploads/2020/02/2009_Jiang_2D-tomographic-velocity-model-building-in-TTI-media.pdf
+- year: 2009
+  type: paper
+  citation: H. Liu, H. Zhou, Z. Zou and **F. Jiang**, Improved shortest-path ray tracing with locally linear velocity variations, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2009_Liu_Zhou_Zou_Jiang_Improved-shortest-path-ray-tracing-with-locally-linear-velocity-variabtion.pdf
+- year: 2009
+  type: paper
+  citation: H. Liu, H. Zhou, **F. Jiang** and Z. Zou, First arrival tomography using depth-varying velocity gradients, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2009_Liu_Zhou_Jiang_Zou_First-arrival-tomography-using-depth-varying-velocity-gradients.pdf
+- year: 2009
+  type: paper
+  citation: Z. Zou, H. Zhou, **F. Jiang** and H. Liu, The role of acquisition geometry and components for imaging microseismicity, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2009_Zou_Zhou_Jiang_Liu_The-role-of-acquisition-geometry-and-component-for-imaging-microseismicity.pdf
+- year: 2008
+  type: paper
+  citation: P. Li, Z. Yan, H. Zhou, H. Liu, **F. Jiang**, Application of 2-D deformable-layer tomostatics in western China
+  pdf: /assets/uploads/2020/02/2008_Li_Yan_He_Zhou_Liu_Jiang_Application-of-2D-deformable-layer-tomostatics-in-wenstern-China.pdf
+- year: 2008
+  type: paper
+  citation: H. Zhou, H. Liu, **F. Jiang** and P. Li, First-break deformable-layer tomostatics constrained by shallow reflections, SEG Expanded Abstract
+  pdf: /assets/uploads/2020/02/2008_Zhou_Liu_Jiang_Li_first-break-deformable-layer-tomostatics-constrained-by-shallow-reflections.pdf
