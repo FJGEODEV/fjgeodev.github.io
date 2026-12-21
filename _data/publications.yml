@@ -4,6 +4,14 @@
 
 - year: 2026
   type: paper
+  citation: '**F. Jiang**, T. Dutta, and K. Osypov, Variational Autoencoder–Based Rock Physics Modeling for Linking Elastic Properties Under Physical Constraints'
+  pdf: /assets/papers/2026_Rock_Physics_With_VAE.pdf
+- year: 2026
+  type: paper
+  citation: 'K. Osypov, **F. Jiang**, M. Belonosov, M. Gomes, T. Dutta, S. Hu, B. Li, and S. Singh, Variational inference for rock properties from seismic and wells (submitted)'
+  pdf: /assets/papers/VAE_for_RockProperties_submitted.pdf
+- year: 2026
+  type: paper
   citation: '**F. Jiang**, M. Gomes, and K. Osypov, Uncertainty-Aware Acoustic Impedance Inversion from Seismic and Well Data Using a MultiChannel Variational Autoencoder'
   pdf: /assets/papers/2026_MultiCH_VAE_FINAL.pdf
 - year: 2026

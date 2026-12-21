@@ -7,12 +7,14 @@
   pdf: /assets/papers/2026_MultiCH_VAE_FINAL.pdf
   images:
   - /assets/uploads/2026/01/Multi-C-VAE.png
+  caption: A multi-channel variational autoencoder jointly conditions on seismic, well-derived impedance trends, velocity and relative geologic time (RGT), and outputs both mean impedance and voxel-wise uncertainty. Residual-energy maps show that adding velocity and RGT lowers residuals and uncertainty, giving a well-calibrated inversion.
   year: 2026
 - title: Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes
   authors: Jiang et al
   pdf: /assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf
   images:
   - /assets/uploads/2026/01/ddpm_gascloud.png
+  caption: A conditional denoising diffusion probabilistic model (DDPM) learns a prior over clean seismic and restores the amplitude and bandwidth lost beneath gas clouds, while preserving reflector continuity and avoiding the artifacts of inverse-Q filtering and spectral balancing.
   year: 2026
 - title: Vision Transformer with Affinity Similarity Model for Interactive Seismic Interpretation
   authors: Jiang et al
