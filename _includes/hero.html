@@ -1,4 +1,4 @@
-{% comment %} Home-page hero: animated seismic wiggle section (assets/js/site.js). {% endcomment %}
+{% comment %} Home-page hero: animated denoising-diffusion canvas (assets/js/site.js). {% endcomment %}
 <section class="hero" id="hero">
   <canvas id="seismic" aria-hidden="true"></canvas>
   <div class="hero-inner wrap">
@@ -10,7 +10,12 @@
       <a class="btn btn-ghost" href="#highlights">Research highlights</a>
       <a class="btn btn-ghost" href="{{ '/projects-2/' | relative_url }}">Projects</a>
     </div>
-    <p class="hero-hint">✦ move your mouse or tap to send a seismic wave</p>
+    <p class="hero-hint">✦ hover to guide the denoiser · click to draw a new sample</p>
+  </div>
+  <div class="hero-hud" id="hero-hud" aria-hidden="true">
+    <div class="hud-row"><span class="hud-dot"></span><span class="hud-phase">reverse diffusion · denoising</span></div>
+    <div class="hud-row hud-mono">t = <span class="hud-t">1000</span> / 1000 · DDPM · cosine schedule</div>
+    <div class="hud-bar"><i></i></div>
   </div>
   <a class="hero-scroll" href="#content" aria-label="Scroll down">⌄</a>
 </section>
