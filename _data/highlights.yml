@@ -2,6 +2,12 @@
 # To add one, copy an entry to the top. Fields: title, authors, year, pdf, images (list), caption.
 # Upload figures to assets/ and reference them as /assets/....
 
+- title: Uncertainty-Aware Acoustic Impedance Inversion from Seismic and Well Data Using a MultiChannel Variational Autoencoder
+  authors: Jiang et al
+  pdf: /assets/papers/2026_MultiCH_VAE_FINAL.pdf
+  images:
+  - /assets/uploads/2026/01/Multi-C-VAE.png
+  year: 2026
 - title: Diffusion Probabilistic Model-Based Recovery of Gas-Cloud Attenuated Seismic Amplitudes
   authors: Jiang et al
   pdf: /assets/papers/2026_GasCloud_Recovery_DiffusionModel_4P_Final.pdf
